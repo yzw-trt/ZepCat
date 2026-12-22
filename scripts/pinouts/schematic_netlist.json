@@ -1,0 +1,4987 @@
+{
+  "components": {
+    "J1": {
+      "comment": "TYPE-C-16P",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "A4": "VBUS_IN",
+        "A5": "VBUS_IN",
+        "B5": "N_01_1",
+        "A6": "CHG_DP",
+        "A7": "CHG_DN",
+        "A1": "GND",
+        "S1": "GND"
+      }
+    },
+    "D2": {
+      "comment": "SMBJ5.0A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VBUS_IN",
+        "2": "CHG_DP"
+      }
+    },
+    "R1": {
+      "comment": "5.1k",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VBUS_IN",
+        "2": "GND"
+      }
+    },
+    "R2": {
+      "comment": "5.1k",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_1",
+        "2": "GND"
+      }
+    },
+    "D1": {
+      "comment": "USBLC6-2SC6",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "CHG_DP",
+        "2": "GND",
+        "3": "CHG_DN",
+        "6": "CHG_DP",
+        "5": "VBUS_IN",
+        "4": "CHG_DN"
+      }
+    },
+    "U1": {
+      "comment": "BQ25895",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VBUS_IN",
+        "23": "N_01_2",
+        "2": "CHG_DP",
+        "3": "CHG_DN",
+        "4": "N_01_3",
+        "5": "I2C1_SCL",
+        "6": "I2C1_SDA",
+        "7": "CHG_INT",
+        "8": "GND",
+        "9": "GND",
+        "10": "N_01_4",
+        "11": "BAT_NTC",
+        "12": "KEY_PWRON",
+        "19": "N_01_5",
+        "20": "N_01_5",
+        "21": "N_01_6",
+        "22": "N_01_7",
+        "15": "GND",
+        "16": "GND",
+        "13": "VBAT",
+        "14": "VBAT",
+        "24": "N_01_8",
+        "17": "GND",
+        "18": "GND",
+        "25": "GND"
+      }
+    },
+    "C1": {
+      "comment": "10uF/25V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VBUS_IN",
+        "2": "CHG_DP"
+      }
+    },
+    "C2": {
+      "comment": "10uF/25V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_2",
+        "2": "GND"
+      }
+    },
+    "R3": {
+      "comment": "1k",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "GND",
+        "2": "N_01_3"
+      }
+    },
+    "D3": {
+      "comment": "LED_RED",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "R4": {
+      "comment": "150R",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "GND",
+        "2": "N_01_4"
+      }
+    },
+    "L1": {
+      "comment": "1.0uH/6A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_5",
+        "2": "GND"
+      }
+    },
+    "C3": {
+      "comment": "22uF/10V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "GND",
+        "2": "GND"
+      }
+    },
+    "C4": {
+      "comment": "47nF",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_6",
+        "2": "N_01_5"
+      }
+    },
+    "C5": {
+      "comment": "4.7uF",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_7",
+        "2": "GND"
+      }
+    },
+    "C6": {
+      "comment": "22uF/10V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VBAT",
+        "2": "GND"
+      }
+    },
+    "J2": {
+      "comment": "BAT_3.7V_8000mAh",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VBAT",
+        "2": "BAT_NTC",
+        "3": "GND"
+      }
+    },
+    "R5": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "BAT_NTC"
+      }
+    },
+    "U2": {
+      "comment": "CW2015",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "GND",
+        "2": "VBAT",
+        "3": "VBAT",
+        "4": "GND",
+        "8": "I2C1_SCL",
+        "7": "I2C1_SDA",
+        "6": "CHG_INT",
+        "5": "GND"
+      }
+    },
+    "U3": {
+      "comment": "TPS61230A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "4": "VSYS",
+        "2": "VSYS",
+        "5": "N_01_9",
+        "6": "GND",
+        "7": "VCC5V0_SYS",
+        "3": "BST_5V",
+        "1": "BST_5V"
+      }
+    },
+    "L2": {
+      "comment": "1.0uH/4A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VSYS",
+        "2": "N_01_9"
+      }
+    },
+    "C7": {
+      "comment": "22uF/10V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "R6": {
+      "comment": "402k",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VCC5V0_SYS",
+        "2": "BST_5V"
+      }
+    },
+    "R7": {
+      "comment": "100k",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "BST_5V",
+        "2": "GND"
+      }
+    },
+    "C8": {
+      "comment": "22uF/10V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VCC5V0_SYS",
+        "2": "GND"
+      }
+    },
+    "C9": {
+      "comment": "10nF",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "BST_5V",
+        "2": "GND"
+      }
+    },
+    "U5": {
+      "comment": "TCS4525",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VSYS",
+        "2": "PMIC_EXT_EN",
+        "3": "I2C0_SCL",
+        "4": "I2C0_SDA",
+        "5": "GND",
+        "6": "N_01_10",
+        "7": "VDD_CPU",
+        "8": "GND"
+      }
+    },
+    "C10": {
+      "comment": "22uF/10V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "L8": {
+      "comment": "0.47uH/5A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_10",
+        "2": "VDD_CPU"
+      }
+    },
+    "C11": {
+      "comment": "22uF/6.3V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VDD_CPU",
+        "2": "GND"
+      }
+    },
+    "U4": {
+      "comment": "RK809-5",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "11": "VSYS",
+        "10": "VSYS",
+        "24": "VSYS",
+        "66": "VSYS",
+        "54": "VSYS",
+        "22": "VSYS",
+        "30": "VSYS",
+        "4": "VSYS",
+        "1": "I2C0_SCL",
+        "2": "I2C0_SDA",
+        "7": "PMIC_INT",
+        "49": "PMIC_SLEEP",
+        "52": "KEY_PWRON",
+        "67": "NPOR",
+        "68": "CLK32K_IN",
+        "60": "PMIC_EXT_EN",
+        "50": "N_01_11",
+        "51": "N_01_12",
+        "45": "N_01_13",
+        "47": "GND",
+        "69": "GND",
+        "12": "N_01_14",
+        "13": "VDD_LOGIC",
+        "9": "N_01_15",
+        "8": "VDD_GPU",
+        "25": "N_01_16",
+        "27": "VCC_DDR",
+        "65": "N_01_17",
+        "64": "VCC3V3_SYS",
+        "53": "N_01_18",
+        "59": "VCC_1V8",
+        "23": "VCC_1V8_PMU",
+        "21": "VCC_0V9_PMU",
+        "20": "VCC_1V8",
+        "28": "VCC3V3_SD",
+        "29": "VCC3V3_SYS",
+        "31": "VCC1V8_MIPI",
+        "3": "VCC0V9_MIPI",
+        "5": "VCC_1V8",
+        "6": "VCC3V3_LCD",
+        "44": "VCC_1V8_PMU",
+        "48": "VCC_1V8_PMU"
+      }
+    },
+    "C12": {
+      "comment": "10uF/10V",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "VSYS",
+        "2": "GND"
+      }
+    },
+    "Y1": {
+      "comment": "32.768kHz",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_12",
+        "3": "N_01_11"
+      }
+    },
+    "C13": {
+      "comment": "12pF",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_12",
+        "2": "GND"
+      }
+    },
+    "C14": {
+      "comment": "12pF",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_11",
+        "2": "GND"
+      }
+    },
+    "C15": {
+      "comment": "1uF",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_13",
+        "2": "GND"
+      }
+    },
+    "L3": {
+      "comment": "0.47uH/4A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_14",
+        "2": "VDD_LOGIC"
+      }
+    },
+    "L4": {
+      "comment": "0.47uH/4A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_15",
+        "2": "VDD_GPU"
+      }
+    },
+    "L5": {
+      "comment": "1.0uH/3A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_16",
+        "2": "VCC_DDR"
+      }
+    },
+    "L6": {
+      "comment": "1.0uH/3A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_17",
+        "2": "VCC3V3_SYS"
+      }
+    },
+    "L7": {
+      "comment": "1.0uH/3A",
+      "fp": "",
+      "sheet": "01_Power_Battery_Charging.SchDoc",
+      "pins": {
+        "1": "N_01_18",
+        "2": "VCC_1V8"
+      }
+    },
+    "U6": {
+      "comment": "RK3568",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "AF28": "NPOR",
+        "AF27": "N_02_1",
+        "AH27": "NPOR",
+        "AD23": "CLK32K_IN",
+        "AG28": "PMIC_SLEEP",
+        "AA22": "PMIC_INT",
+        "AF24": "I2C0_SCL",
+        "AB21": "I2C0_SDA",
+        "AG24": "I2C1_SCL",
+        "AB20": "I2C1_SDA",
+        "B27": "RECOVERY_KEY",
+        "Y20": "VCC3V3_SYS",
+        "W19": "VCC3V3_SYS",
+        "H17": "VCC_1V8",
+        "H18": "VCC_1V8",
+        "L22": "VCC3V3_SYS",
+        "J21": "VCC3V3_SYS",
+        "V10": "VCC3V3_SYS",
+        "R9": "VCC3V3_SYS",
+        "J15": "VDD_CPU",
+        "K15": "VDD_CPU",
+        "L15": "VDD_CPU",
+        "M15": "VDD_CPU",
+        "L12": "VDD_LOGIC",
+        "M12": "VDD_LOGIC",
+        "N13": "VDD_LOGIC",
+        "P13": "VDD_LOGIC",
+        "R13": "VDD_GPU",
+        "T13": "VDD_GPU",
+        "U11": "VDD_GPU",
+        "A6": "GND",
+        "N17": "GND",
+        "R17": "GND",
+        "V8": "GND",
+        "N28": "GND",
+        "R26": "GND",
+        "A24": "EMMC_D0",
+        "C21": "EMMC_D1",
+        "B24": "EMMC_D2",
+        "D21": "EMMC_D3",
+        "A25": "EMMC_D4",
+        "E21": "EMMC_D5",
+        "E22": "EMMC_D6",
+        "B25": "EMMC_D7",
+        "B22": "EMMC_CMD",
+        "A23": "N_02_2",
+        "A26": "N_02_3",
+        "F20": "EMMC_RSTn",
+        "F2": "DDR_DQ_A[0:15]",
+        "DQS_A": "DDR_DQS_A",
+        "CA_A": "DDR_CA_A[0:5]",
+        "CK_A": "DDR_CK_A",
+        "CS_A": "DDR_CS_A",
+        "DQ_B": "DDR_DQ_B[0:15]",
+        "DQS_B": "DDR_DQS_B",
+        "CA_B": "DDR_CA_B[0:5]",
+        "CK_B": "DDR_CK_B",
+        "CS_B": "DDR_CS_B",
+        "F11": "LPDDR4_RESETn",
+        "ZQ": "N_02_6",
+        "W16": "VCC0V9_MIPI",
+        "Y17": "VCC1V8_MIPI",
+        "AE23": "LCD_BL_PWM",
+        "AD22": "LCD_RST",
+        "AD21": "LCD_BL_EN",
+        "AC22": "TP_INT",
+        "AA20": "TP_RST",
+        "AH17": "MIPI_DSI_D0P",
+        "AG17": "MIPI_DSI_D0N",
+        "AH16": "MIPI_DSI_D1P",
+        "AG16": "MIPI_DSI_D1N",
+        "AH15": "MIPI_DSI_CLKP",
+        "AG15": "MIPI_DSI_CLKN",
+        "AH14": "MIPI_DSI_D2P",
+        "AG14": "MIPI_DSI_D2N",
+        "AH13": "MIPI_DSI_D3P",
+        "AG13": "MIPI_DSI_D3N",
+        "F28": "N_04_1",
+        "G27": "N_04_2",
+        "C27": "N_04_3",
+        "C28": "N_04_4",
+        "D27": "N_04_5",
+        "G28": "N_04_6",
+        "F27": "RGMII_RXD0",
+        "H25": "RGMII_RXD1",
+        "E27": "RGMII_RXD2",
+        "E28": "RGMII_RXD3",
+        "B28": "RGMII_RXC",
+        "F24": "RGMII_RXCTL",
+        "H24": "GMAC0_MDC",
+        "H23": "GMAC0_MDIO",
+        "AH26": "PHY_RSTn",
+        "AE24": "PHY_INTn",
+        "E18": "UART3_TX",
+        "D18": "UART3_RX",
+        "A19": "RS485_1_DE",
+        "C20": "UART4_TX",
+        "F18": "UART4_RX",
+        "AD4": "RS485_2_DE",
+        "P24": "USB_HOST_DP",
+        "P25": "USB_HOST_DM",
+        "AF25": "USB_HOST_EN",
+        "AH24": "UART2_TX_DBG",
+        "AC20": "UART2_RX_DBG",
+        "J25": "SD0_D0",
+        "J24": "SD0_D1",
+        "H26": "SD0_D2",
+        "J23": "SD0_D3",
+        "H28": "SD0_CLK",
+        "H27": "SD0_CMD",
+        "Y22": "SD0_DET",
+        "AG27": "LED_SYS_EN"
+      }
+    },
+    "Y2": {
+      "comment": "24MHz/12pF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_1",
+        "3": "NPOR"
+      }
+    },
+    "C21": {
+      "comment": "12pF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_1",
+        "2": "GND"
+      }
+    },
+    "C22": {
+      "comment": "12pF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "NPOR",
+        "2": "PMIC_SLEEP"
+      }
+    },
+    "R8": {
+      "comment": "2.2k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_1V8_PMU",
+        "2": "I2C0_SCL"
+      }
+    },
+    "R9": {
+      "comment": "2.2k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_1V8_PMU",
+        "2": "I2C0_SDA"
+      }
+    },
+    "R10": {
+      "comment": "2.2k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "I2C1_SCL"
+      }
+    },
+    "R11": {
+      "comment": "2.2k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "I2C1_SDA"
+      }
+    },
+    "C23": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VDD_CPU",
+        "2": "GND"
+      }
+    },
+    "C24": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VDD_CPU",
+        "2": "GND"
+      }
+    },
+    "C25": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VDD_LOGIC",
+        "2": "GND"
+      }
+    },
+    "C26": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VDD_LOGIC",
+        "2": "GND"
+      }
+    },
+    "C27": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VDD_GPU",
+        "2": "GND"
+      }
+    },
+    "C28": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "U7": {
+      "comment": "KLMAG1JETD-B041",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "H3": "EMMC_D0",
+        "H4": "EMMC_D1",
+        "H5": "EMMC_D2",
+        "J2": "EMMC_D3",
+        "J3": "EMMC_D4",
+        "J4": "EMMC_D5",
+        "J5": "EMMC_D6",
+        "J6": "EMMC_D7",
+        "W5": "EMMC_CMD",
+        "W6": "N_02_4",
+        "R5": "N_02_3",
+        "K5": "EMMC_RSTn",
+        "M6": "VCC3V3_SYS",
+        "C6": "VCC_1V8",
+        "K2": "N_02_5",
+        "P5": "GND"
+      }
+    },
+    "R12": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_2",
+        "2": "N_02_4"
+      }
+    },
+    "R13": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_3",
+        "2": "GND"
+      }
+    },
+    "C29": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_5",
+        "2": "GND"
+      }
+    },
+    "R14": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_1V8",
+        "2": "EMMC_CMD"
+      }
+    },
+    "R15": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_1V8",
+        "2": "EMMC_RSTn"
+      }
+    },
+    "C30": {
+      "comment": "4.7uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "C31": {
+      "comment": "4.7uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_1V8",
+        "2": "GND"
+      }
+    },
+    "U8": {
+      "comment": "MT53E1G32D2FW-046",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "DQ_A": "DDR_DQ_A[0:15]",
+        "DQS_A": "DDR_DQS_A",
+        "CA_A": "DDR_CA_A[0:5]",
+        "CK_A": "DDR_CK_A",
+        "CS_A": "DDR_CS_A",
+        "DQ_B": "DDR_DQ_B[0:15]",
+        "DQS_B": "DDR_DQS_B",
+        "CA_B": "DDR_CA_B[0:5]",
+        "CK_B": "DDR_CK_B",
+        "CS_B": "DDR_CS_B",
+        "T11": "LPDDR4_RESETn",
+        "A5": "N_02_7",
+        "F1": "VCC_1V8",
+        "A4": "VCC_DDR",
+        "B3": "VCC_DDR",
+        "A3": "GND"
+      }
+    },
+    "R16": {
+      "comment": "240R/1%",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_6",
+        "2": "GND"
+      }
+    },
+    "R17": {
+      "comment": "240R/1%",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "N_02_7",
+        "2": "VCC_DDR"
+      }
+    },
+    "C32": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_DDR",
+        "2": "GND"
+      }
+    },
+    "C33": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_DDR",
+        "2": "GND"
+      }
+    },
+    "C34": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_DDR",
+        "2": "GND"
+      }
+    },
+    "C35": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "02_RK3568_Core_DDR_eMMC.SchDoc",
+      "pins": {
+        "1": "VCC_1V8",
+        "2": "GND"
+      }
+    },
+    "J3": {
+      "comment": "LCD_MIPI_40P",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "LED_K",
+        "2": "LED_A",
+        "4": "VCC3V3_LCD",
+        "6": "VCC1V8_MIPI",
+        "8": "LCD_RST",
+        "10": "GND",
+        "11": "MIPI_DSI_D0P",
+        "12": "MIPI_DSI_D0N",
+        "14": "MIPI_DSI_D1P",
+        "15": "MIPI_DSI_D1N",
+        "17": "MIPI_DSI_CLKP",
+        "18": "MIPI_DSI_CLKN",
+        "20": "MIPI_DSI_D2P",
+        "21": "MIPI_DSI_D2N",
+        "23": "MIPI_DSI_D3P",
+        "24": "MIPI_DSI_D3N",
+        "26": "GND",
+        "40": "GND"
+      }
+    },
+    "C36": {
+      "comment": "4.7uF",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "VCC3V3_LCD",
+        "2": "GND"
+      }
+    },
+    "C37": {
+      "comment": "1uF",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "VCC1V8_MIPI",
+        "2": "GND"
+      }
+    },
+    "U9": {
+      "comment": "MP3302DJ",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "5": "VCC5V0_SYS",
+        "4": "LCD_BL_PWM",
+        "2": "GND",
+        "1": "N_03_1",
+        "3": "LED_K"
+      }
+    },
+    "C38": {
+      "comment": "4.7uF/10V",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "VCC5V0_SYS",
+        "2": "GND"
+      }
+    },
+    "R18": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "LCD_BL_PWM",
+        "2": "GND"
+      }
+    },
+    "L9": {
+      "comment": "10uH/1.5A",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "VCC5V0_SYS",
+        "2": "N_03_1"
+      }
+    },
+    "D4": {
+      "comment": "B5819W/40V",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "N_03_1",
+        "2": "LED_A"
+      }
+    },
+    "C39": {
+      "comment": "1uF/50V",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "LED_A",
+        "2": "GND"
+      }
+    },
+    "R19": {
+      "comment": "5.1R/1%",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "LED_K",
+        "2": "GND"
+      }
+    },
+    "J4": {
+      "comment": "CTP_6P_FPC",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND",
+        "3": "I2C1_SCL",
+        "4": "I2C1_SDA",
+        "5": "TP_INT",
+        "6": "TP_RST"
+      }
+    },
+    "C40": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "D5": {
+      "comment": "SRV05-4",
+      "fp": "",
+      "sheet": "03_Display_MIPI_Touch.SchDoc",
+      "pins": {
+        "1": "I2C1_SCL",
+        "2": "GND",
+        "3": "I2C1_SDA",
+        "6": "TP_INT",
+        "5": "VCC3V3_SYS",
+        "4": "TP_RST"
+      }
+    },
+    "R20": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_1",
+        "2": "RGMII_TXD0"
+      }
+    },
+    "R21": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_2",
+        "2": "RGMII_TXD1"
+      }
+    },
+    "R22": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_3",
+        "2": "RGMII_TXD2"
+      }
+    },
+    "R23": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_4",
+        "2": "RGMII_TXD3"
+      }
+    },
+    "R24": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_5",
+        "2": "RGMII_TXC"
+      }
+    },
+    "R25": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_6",
+        "2": "RGMII_TXCTL"
+      }
+    },
+    "U10": {
+      "comment": "RTL8211F-CG",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "18": "RGMII_TXD0",
+        "17": "RGMII_TXD1",
+        "16": "RGMII_TXD2",
+        "15": "RGMII_TXD3",
+        "20": "RGMII_TXC",
+        "19": "RGMII_TXCTL",
+        "25": "RGMII_RXD0",
+        "24": "RGMII_RXD1",
+        "23": "RGMII_RXD2",
+        "22": "RGMII_RXD3",
+        "27": "RGMII_RXC",
+        "26": "RGMII_RXCTL",
+        "13": "GMAC0_MDC",
+        "14": "GMAC0_MDIO",
+        "12": "PHY_RSTn",
+        "31": "PHY_INTn",
+        "36": "N_04_7",
+        "37": "N_04_8",
+        "39": "GND",
+        "1": "MDI0_P",
+        "2": "MDI0_N",
+        "4": "MDI1_P",
+        "5": "MDI1_N",
+        "6": "MDI2_P",
+        "7": "MDI2_N",
+        "9": "MDI3_P",
+        "10": "MDI3_N",
+        "32": "PHY_LED0",
+        "33": "PHY_LED1",
+        "34": "PHY_LED2",
+        "35": "N_04_9",
+        "29": "VCC3V3_SYS",
+        "28": "VCC3V3_SYS",
+        "11": "VCC3V3_SYS",
+        "40": "VCC3V3_SYS",
+        "30": "N_04_10",
+        "21": "PHY_1V0",
+        "3": "PHY_1V0",
+        "8": "PHY_1V0",
+        "38": "PHY_1V0",
+        "41": "GND"
+      }
+    },
+    "Y3": {
+      "comment": "25MHz/18pF",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_8",
+        "3": "N_04_7"
+      }
+    },
+    "C41": {
+      "comment": "18pF",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_8",
+        "2": "GND"
+      }
+    },
+    "C42": {
+      "comment": "18pF",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_7",
+        "2": "GND"
+      }
+    },
+    "R26": {
+      "comment": "2.49k/1%",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "GND",
+        "2": "GND"
+      }
+    },
+    "R27": {
+      "comment": "1.5k",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GMAC0_MDIO"
+      }
+    },
+    "R28": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "PHY_RSTn"
+      }
+    },
+    "R29": {
+      "comment": "4.7k",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "PHY_INTn"
+      }
+    },
+    "R30": {
+      "comment": "4.7k",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "RGMII_RXD0"
+      }
+    },
+    "R31": {
+      "comment": "4.7k",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "RGMII_RXD1"
+      }
+    },
+    "R32": {
+      "comment": "4.7k",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "PHY_LED0"
+      }
+    },
+    "L10": {
+      "comment": "2.2uH/1A",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_10",
+        "2": "PHY_1V0"
+      }
+    },
+    "C43": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "PHY_1V0",
+        "2": "GND"
+      }
+    },
+    "J5": {
+      "comment": "HR911130A",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "MDI0_P",
+        "2": "MDI0_N",
+        "3": "MDI1_P",
+        "4": "MDI1_N",
+        "5": "MDI2_P",
+        "6": "MDI2_N",
+        "7": "MDI3_P",
+        "8": "MDI3_N",
+        "9": "N_04_11",
+        "10": "GND",
+        "11": "GND",
+        "12": "PHY_LED1",
+        "13": "N_04_12",
+        "14": "PHY_LED2",
+        "S1": "N_04_13"
+      }
+    },
+    "C44": {
+      "comment": "100nF/50V",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_11",
+        "2": "GND"
+      }
+    },
+    "R33": {
+      "comment": "470R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "R34": {
+      "comment": "470R",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "N_04_12"
+      }
+    },
+    "C45": {
+      "comment": "1000pF/2kV",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "N_04_13",
+        "2": "GND"
+      }
+    },
+    "D6": {
+      "comment": "SRV05-4",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "MDI0_P",
+        "2": "GND",
+        "3": "MDI0_N",
+        "6": "MDI1_P",
+        "5": "VCC3V3_SYS",
+        "4": "MDI1_N"
+      }
+    },
+    "D7": {
+      "comment": "SRV05-4",
+      "fp": "",
+      "sheet": "04_Gigabit_Ethernet.SchDoc",
+      "pins": {
+        "1": "MDI2_P",
+        "2": "GND",
+        "3": "MDI2_N",
+        "6": "MDI3_P",
+        "5": "VCC3V3_SYS",
+        "4": "MDI3_N"
+      }
+    },
+    "U11": {
+      "comment": "ADM2587EBRWZ",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "2": "VCC3V3_SYS",
+        "8": "VCC3V3_SYS",
+        "4": "UART3_RX",
+        "5": "RS485_1_DE",
+        "6": "RS485_1_DE",
+        "7": "UART3_TX",
+        "1": "GND",
+        "3": "GND",
+        "9": "GND",
+        "10": "GND",
+        "12": "VISO_485_1",
+        "19": "VISO_485_1",
+        "18": "N_05_1",
+        "13": "N_05_1",
+        "17": "N_05_2",
+        "15": "N_05_2",
+        "11": "GND_ISO1",
+        "14": "GND_ISO1",
+        "16": "GND_ISO1",
+        "20": "GND_ISO1"
+      }
+    },
+    "C46": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "C47": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "R35": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "RS485_1_DE",
+        "2": "GND"
+      }
+    },
+    "C48": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VISO_485_1",
+        "2": "GND_ISO1"
+      }
+    },
+    "C49": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VISO_485_1",
+        "2": "GND_ISO1"
+      }
+    },
+    "R36": {
+      "comment": "560R",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VISO_485_1",
+        "2": "N_05_1"
+      }
+    },
+    "R37": {
+      "comment": "560R",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_2",
+        "2": "GND_ISO1"
+      }
+    },
+    "R38": {
+      "comment": "120R",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_1",
+        "2": "N_05_3"
+      }
+    },
+    "JP1": {
+      "comment": "TERM_EN",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_3",
+        "2": "N_05_2"
+      }
+    },
+    "F1": {
+      "comment": "PTC_100mA",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_1",
+        "2": "RS485_1_A"
+      }
+    },
+    "F2": {
+      "comment": "PTC_100mA",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_2",
+        "2": "GND_ISO1"
+      }
+    },
+    "D8": {
+      "comment": "SM712-02HTG",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "RS485_1_A",
+        "2": "GND_ISO1",
+        "3": "GND_ISO1"
+      }
+    },
+    "J6": {
+      "comment": "RS485_CH1_3P",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "RS485_1_A",
+        "2": "GND_ISO1",
+        "3": "GND_ISO1"
+      }
+    },
+    "U12": {
+      "comment": "ADM2587EBRWZ",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "2": "VCC3V3_SYS",
+        "8": "VCC3V3_SYS",
+        "4": "UART4_RX",
+        "5": "RS485_2_DE",
+        "6": "RS485_2_DE",
+        "7": "UART4_TX",
+        "1": "GND",
+        "3": "GND",
+        "9": "GND",
+        "10": "GND",
+        "12": "VISO_485_2",
+        "19": "VISO_485_2",
+        "18": "N_05_4",
+        "13": "N_05_4",
+        "17": "N_05_5",
+        "15": "N_05_5",
+        "11": "GND_ISO2",
+        "14": "GND_ISO2",
+        "16": "GND_ISO2",
+        "20": "GND_ISO2"
+      }
+    },
+    "C50": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "C51": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "GND"
+      }
+    },
+    "R40": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "RS485_2_DE",
+        "2": "GND"
+      }
+    },
+    "C52": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VISO_485_2",
+        "2": "GND_ISO2"
+      }
+    },
+    "C53": {
+      "comment": "100nF",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VISO_485_2",
+        "2": "GND_ISO2"
+      }
+    },
+    "R41": {
+      "comment": "560R",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "VISO_485_2",
+        "2": "N_05_4"
+      }
+    },
+    "R42": {
+      "comment": "560R",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_5",
+        "2": "GND_ISO2"
+      }
+    },
+    "R43": {
+      "comment": "120R",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_4",
+        "2": "N_05_6"
+      }
+    },
+    "JP2": {
+      "comment": "TERM_EN",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_6",
+        "2": "N_05_5"
+      }
+    },
+    "F3": {
+      "comment": "PTC_100mA",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_4",
+        "2": "RS485_2_A"
+      }
+    },
+    "F4": {
+      "comment": "PTC_100mA",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "N_05_5",
+        "2": "GND_ISO2"
+      }
+    },
+    "D9": {
+      "comment": "SM712-02HTG",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "RS485_2_A",
+        "2": "GND_ISO2",
+        "3": "GND_ISO2"
+      }
+    },
+    "J7": {
+      "comment": "RS485_CH2_3P",
+      "fp": "",
+      "sheet": "05_Isolated_RS485.SchDoc",
+      "pins": {
+        "1": "RS485_2_A",
+        "2": "GND_ISO2",
+        "3": "GND_ISO2"
+      }
+    },
+    "U13": {
+      "comment": "SY6280AAC",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "5": "VCC5V0_SYS",
+        "4": "USB_HOST_EN",
+        "2": "GND",
+        "1": "VBUS_USB_HOST",
+        "3": "N_06_1"
+      }
+    },
+    "C54": {
+      "comment": "10uF/10V",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC5V0_SYS",
+        "2": "GND"
+      }
+    },
+    "R45": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "USB_HOST_EN",
+        "2": "GND"
+      }
+    },
+    "R46": {
+      "comment": "6.8k/1%",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "N_06_1",
+        "2": "GND"
+      }
+    },
+    "C55": {
+      "comment": "100uF/10V",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VBUS_USB_HOST",
+        "2": "GND"
+      }
+    },
+    "D10": {
+      "comment": "USBLC6-2SC6",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "USB_HOST_DP",
+        "2": "GND",
+        "3": "USB_HOST_DM",
+        "6": "USB_HOST_DP",
+        "5": "VBUS_USB_HOST",
+        "4": "USB_HOST_DM"
+      }
+    },
+    "J8": {
+      "comment": "USB-A-HOST",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VBUS_USB_HOST",
+        "2": "USB_HOST_DM",
+        "3": "USB_HOST_DP",
+        "4": "GND",
+        "5": "GND",
+        "6": "GND"
+      }
+    },
+    "J9": {
+      "comment": "TF_CARD_SLOT",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "SD0_D2",
+        "2": "SD0_D3",
+        "3": "SD0_CMD",
+        "4": "VCC3V3_SD",
+        "5": "N_06_2",
+        "6": "GND",
+        "7": "SD0_D0",
+        "8": "SD0_D1",
+        "9": "SD0_DET",
+        "S1": "GND"
+      }
+    },
+    "R47": {
+      "comment": "22R",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "SD0_CLK",
+        "2": "N_06_2"
+      }
+    },
+    "R48": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SD",
+        "2": "SD0_CMD"
+      }
+    },
+    "R49": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SD",
+        "2": "SD0_D0"
+      }
+    },
+    "R50": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SD",
+        "2": "SD0_D1"
+      }
+    },
+    "R51": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SD",
+        "2": "SD0_D2"
+      }
+    },
+    "R52": {
+      "comment": "10k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SD",
+        "2": "SD0_D3"
+      }
+    },
+    "C56": {
+      "comment": "10uF",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SD",
+        "2": "GND"
+      }
+    },
+    "J10": {
+      "comment": "UART2_DBG_3P",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "N_06_3",
+        "2": "N_06_4",
+        "3": "GND"
+      }
+    },
+    "R53": {
+      "comment": "100R",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "UART2_TX_DBG",
+        "2": "N_06_3"
+      }
+    },
+    "R54": {
+      "comment": "100R",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "UART2_RX_DBG",
+        "2": "N_06_4"
+      }
+    },
+    "SW1": {
+      "comment": "PWR_KEY",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "KEY_PWRON",
+        "2": "GND"
+      }
+    },
+    "SW2": {
+      "comment": "RST_KEY",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "NPOR",
+        "2": "GND"
+      }
+    },
+    "SW3": {
+      "comment": "MASKROM",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "RECOVERY_KEY",
+        "2": "GND"
+      }
+    },
+    "R55": {
+      "comment": "1k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "VCC3V3_SYS",
+        "2": "N_06_5"
+      }
+    },
+    "D11": {
+      "comment": "LED_GREEN",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "N_06_5",
+        "2": "GND"
+      }
+    },
+    "R56": {
+      "comment": "1k",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "LED_SYS_EN",
+        "2": "N_06_6"
+      }
+    },
+    "D12": {
+      "comment": "LED_BLUE",
+      "fp": "",
+      "sheet": "06_USB_Debug_Misc.SchDoc",
+      "pins": {
+        "1": "N_06_6",
+        "2": "GND"
+      }
+    }
+  },
+  "nets": {
+    "VBUS_IN": [
+      [
+        "J1",
+        "A4"
+      ],
+      [
+        "J1",
+        "A5"
+      ],
+      [
+        "D2",
+        "1"
+      ],
+      [
+        "R1",
+        "1"
+      ],
+      [
+        "D1",
+        "5"
+      ],
+      [
+        "U1",
+        "1"
+      ],
+      [
+        "C1",
+        "1"
+      ]
+    ],
+    "N_01_1": [
+      [
+        "J1",
+        "B5"
+      ],
+      [
+        "R2",
+        "1"
+      ]
+    ],
+    "CHG_DP": [
+      [
+        "J1",
+        "A6"
+      ],
+      [
+        "D2",
+        "2"
+      ],
+      [
+        "D1",
+        "1"
+      ],
+      [
+        "D1",
+        "6"
+      ],
+      [
+        "U1",
+        "2"
+      ],
+      [
+        "C1",
+        "2"
+      ]
+    ],
+    "CHG_DN": [
+      [
+        "J1",
+        "A7"
+      ],
+      [
+        "D1",
+        "3"
+      ],
+      [
+        "D1",
+        "4"
+      ],
+      [
+        "U1",
+        "3"
+      ]
+    ],
+    "GND": [
+      [
+        "J1",
+        "A1"
+      ],
+      [
+        "J1",
+        "S1"
+      ],
+      [
+        "R1",
+        "2"
+      ],
+      [
+        "R2",
+        "2"
+      ],
+      [
+        "D1",
+        "2"
+      ],
+      [
+        "U1",
+        "8"
+      ],
+      [
+        "U1",
+        "9"
+      ],
+      [
+        "U1",
+        "15"
+      ],
+      [
+        "U1",
+        "16"
+      ],
+      [
+        "U1",
+        "17"
+      ],
+      [
+        "U1",
+        "18"
+      ],
+      [
+        "U1",
+        "25"
+      ],
+      [
+        "C2",
+        "2"
+      ],
+      [
+        "R3",
+        "1"
+      ],
+      [
+        "D3",
+        "2"
+      ],
+      [
+        "R4",
+        "1"
+      ],
+      [
+        "L1",
+        "2"
+      ],
+      [
+        "C3",
+        "1"
+      ],
+      [
+        "C3",
+        "2"
+      ],
+      [
+        "C5",
+        "2"
+      ],
+      [
+        "C6",
+        "2"
+      ],
+      [
+        "J2",
+        "3"
+      ],
+      [
+        "U2",
+        "1"
+      ],
+      [
+        "U2",
+        "4"
+      ],
+      [
+        "U2",
+        "5"
+      ],
+      [
+        "U3",
+        "6"
+      ],
+      [
+        "C7",
+        "2"
+      ],
+      [
+        "R7",
+        "2"
+      ],
+      [
+        "C8",
+        "2"
+      ],
+      [
+        "C9",
+        "2"
+      ],
+      [
+        "U5",
+        "5"
+      ],
+      [
+        "U5",
+        "8"
+      ],
+      [
+        "C10",
+        "2"
+      ],
+      [
+        "C11",
+        "2"
+      ],
+      [
+        "U4",
+        "47"
+      ],
+      [
+        "U4",
+        "69"
+      ],
+      [
+        "C12",
+        "2"
+      ],
+      [
+        "C13",
+        "2"
+      ],
+      [
+        "C14",
+        "2"
+      ],
+      [
+        "C15",
+        "2"
+      ],
+      [
+        "U6",
+        "A6"
+      ],
+      [
+        "U6",
+        "N17"
+      ],
+      [
+        "U6",
+        "R17"
+      ],
+      [
+        "U6",
+        "V8"
+      ],
+      [
+        "U6",
+        "N28"
+      ],
+      [
+        "U6",
+        "R26"
+      ],
+      [
+        "C21",
+        "2"
+      ],
+      [
+        "C23",
+        "2"
+      ],
+      [
+        "C24",
+        "2"
+      ],
+      [
+        "C25",
+        "2"
+      ],
+      [
+        "C26",
+        "2"
+      ],
+      [
+        "C27",
+        "2"
+      ],
+      [
+        "C28",
+        "2"
+      ],
+      [
+        "U7",
+        "P5"
+      ],
+      [
+        "R13",
+        "2"
+      ],
+      [
+        "C29",
+        "2"
+      ],
+      [
+        "C30",
+        "2"
+      ],
+      [
+        "C31",
+        "2"
+      ],
+      [
+        "U8",
+        "A3"
+      ],
+      [
+        "R16",
+        "2"
+      ],
+      [
+        "C32",
+        "2"
+      ],
+      [
+        "C33",
+        "2"
+      ],
+      [
+        "C34",
+        "2"
+      ],
+      [
+        "C35",
+        "2"
+      ],
+      [
+        "J3",
+        "10"
+      ],
+      [
+        "J3",
+        "26"
+      ],
+      [
+        "J3",
+        "40"
+      ],
+      [
+        "C36",
+        "2"
+      ],
+      [
+        "C37",
+        "2"
+      ],
+      [
+        "U9",
+        "2"
+      ],
+      [
+        "C38",
+        "2"
+      ],
+      [
+        "R18",
+        "2"
+      ],
+      [
+        "C39",
+        "2"
+      ],
+      [
+        "R19",
+        "2"
+      ],
+      [
+        "J4",
+        "2"
+      ],
+      [
+        "C40",
+        "2"
+      ],
+      [
+        "D5",
+        "2"
+      ],
+      [
+        "U10",
+        "39"
+      ],
+      [
+        "U10",
+        "41"
+      ],
+      [
+        "C41",
+        "2"
+      ],
+      [
+        "C42",
+        "2"
+      ],
+      [
+        "R26",
+        "1"
+      ],
+      [
+        "R26",
+        "2"
+      ],
+      [
+        "C43",
+        "2"
+      ],
+      [
+        "J5",
+        "10"
+      ],
+      [
+        "J5",
+        "11"
+      ],
+      [
+        "C44",
+        "2"
+      ],
+      [
+        "R33",
+        "2"
+      ],
+      [
+        "C45",
+        "2"
+      ],
+      [
+        "D6",
+        "2"
+      ],
+      [
+        "D7",
+        "2"
+      ],
+      [
+        "U11",
+        "1"
+      ],
+      [
+        "U11",
+        "3"
+      ],
+      [
+        "U11",
+        "9"
+      ],
+      [
+        "U11",
+        "10"
+      ],
+      [
+        "C46",
+        "2"
+      ],
+      [
+        "C47",
+        "2"
+      ],
+      [
+        "R35",
+        "2"
+      ],
+      [
+        "U12",
+        "1"
+      ],
+      [
+        "U12",
+        "3"
+      ],
+      [
+        "U12",
+        "9"
+      ],
+      [
+        "U12",
+        "10"
+      ],
+      [
+        "C50",
+        "2"
+      ],
+      [
+        "C51",
+        "2"
+      ],
+      [
+        "R40",
+        "2"
+      ],
+      [
+        "U13",
+        "2"
+      ],
+      [
+        "C54",
+        "2"
+      ],
+      [
+        "R45",
+        "2"
+      ],
+      [
+        "R46",
+        "2"
+      ],
+      [
+        "C55",
+        "2"
+      ],
+      [
+        "D10",
+        "2"
+      ],
+      [
+        "J8",
+        "4"
+      ],
+      [
+        "J8",
+        "5"
+      ],
+      [
+        "J8",
+        "6"
+      ],
+      [
+        "J9",
+        "6"
+      ],
+      [
+        "J9",
+        "S1"
+      ],
+      [
+        "C56",
+        "2"
+      ],
+      [
+        "J10",
+        "3"
+      ],
+      [
+        "SW1",
+        "2"
+      ],
+      [
+        "SW2",
+        "2"
+      ],
+      [
+        "SW3",
+        "2"
+      ],
+      [
+        "D11",
+        "2"
+      ],
+      [
+        "D12",
+        "2"
+      ]
+    ],
+    "N_01_2": [
+      [
+        "U1",
+        "23"
+      ],
+      [
+        "C2",
+        "1"
+      ]
+    ],
+    "N_01_3": [
+      [
+        "U1",
+        "4"
+      ],
+      [
+        "R3",
+        "2"
+      ]
+    ],
+    "I2C1_SCL": [
+      [
+        "U1",
+        "5"
+      ],
+      [
+        "U2",
+        "8"
+      ],
+      [
+        "U6",
+        "AG24"
+      ],
+      [
+        "R10",
+        "2"
+      ],
+      [
+        "J4",
+        "3"
+      ],
+      [
+        "D5",
+        "1"
+      ]
+    ],
+    "I2C1_SDA": [
+      [
+        "U1",
+        "6"
+      ],
+      [
+        "U2",
+        "7"
+      ],
+      [
+        "U6",
+        "AB20"
+      ],
+      [
+        "R11",
+        "2"
+      ],
+      [
+        "J4",
+        "4"
+      ],
+      [
+        "D5",
+        "3"
+      ]
+    ],
+    "CHG_INT": [
+      [
+        "U1",
+        "7"
+      ],
+      [
+        "U2",
+        "6"
+      ]
+    ],
+    "N_01_4": [
+      [
+        "U1",
+        "10"
+      ],
+      [
+        "R4",
+        "2"
+      ]
+    ],
+    "BAT_NTC": [
+      [
+        "U1",
+        "11"
+      ],
+      [
+        "J2",
+        "2"
+      ],
+      [
+        "R5",
+        "2"
+      ]
+    ],
+    "KEY_PWRON": [
+      [
+        "U1",
+        "12"
+      ],
+      [
+        "U4",
+        "52"
+      ],
+      [
+        "SW1",
+        "1"
+      ]
+    ],
+    "N_01_5": [
+      [
+        "U1",
+        "19"
+      ],
+      [
+        "U1",
+        "20"
+      ],
+      [
+        "L1",
+        "1"
+      ],
+      [
+        "C4",
+        "2"
+      ]
+    ],
+    "N_01_6": [
+      [
+        "U1",
+        "21"
+      ],
+      [
+        "C4",
+        "1"
+      ]
+    ],
+    "N_01_7": [
+      [
+        "U1",
+        "22"
+      ],
+      [
+        "C5",
+        "1"
+      ]
+    ],
+    "VBAT": [
+      [
+        "U1",
+        "13"
+      ],
+      [
+        "U1",
+        "14"
+      ],
+      [
+        "C6",
+        "1"
+      ],
+      [
+        "J2",
+        "1"
+      ],
+      [
+        "U2",
+        "2"
+      ],
+      [
+        "U2",
+        "3"
+      ]
+    ],
+    "N_01_8": [
+      [
+        "U1",
+        "24"
+      ]
+    ],
+    "VSYS": [
+      [
+        "D3",
+        "1"
+      ],
+      [
+        "U3",
+        "4"
+      ],
+      [
+        "U3",
+        "2"
+      ],
+      [
+        "L2",
+        "1"
+      ],
+      [
+        "C7",
+        "1"
+      ],
+      [
+        "U5",
+        "1"
+      ],
+      [
+        "C10",
+        "1"
+      ],
+      [
+        "U4",
+        "11"
+      ],
+      [
+        "U4",
+        "10"
+      ],
+      [
+        "U4",
+        "24"
+      ],
+      [
+        "U4",
+        "66"
+      ],
+      [
+        "U4",
+        "54"
+      ],
+      [
+        "U4",
+        "22"
+      ],
+      [
+        "U4",
+        "30"
+      ],
+      [
+        "U4",
+        "4"
+      ],
+      [
+        "C12",
+        "1"
+      ]
+    ],
+    "VCC3V3_SYS": [
+      [
+        "R5",
+        "1"
+      ],
+      [
+        "U4",
+        "64"
+      ],
+      [
+        "U4",
+        "29"
+      ],
+      [
+        "L6",
+        "2"
+      ],
+      [
+        "U6",
+        "Y20"
+      ],
+      [
+        "U6",
+        "W19"
+      ],
+      [
+        "U6",
+        "L22"
+      ],
+      [
+        "U6",
+        "J21"
+      ],
+      [
+        "U6",
+        "V10"
+      ],
+      [
+        "U6",
+        "R9"
+      ],
+      [
+        "R10",
+        "1"
+      ],
+      [
+        "R11",
+        "1"
+      ],
+      [
+        "C28",
+        "1"
+      ],
+      [
+        "U7",
+        "M6"
+      ],
+      [
+        "C30",
+        "1"
+      ],
+      [
+        "J4",
+        "1"
+      ],
+      [
+        "C40",
+        "1"
+      ],
+      [
+        "D5",
+        "5"
+      ],
+      [
+        "U10",
+        "29"
+      ],
+      [
+        "U10",
+        "28"
+      ],
+      [
+        "U10",
+        "11"
+      ],
+      [
+        "U10",
+        "40"
+      ],
+      [
+        "R27",
+        "1"
+      ],
+      [
+        "R28",
+        "1"
+      ],
+      [
+        "R29",
+        "1"
+      ],
+      [
+        "R30",
+        "1"
+      ],
+      [
+        "R31",
+        "1"
+      ],
+      [
+        "R32",
+        "1"
+      ],
+      [
+        "R33",
+        "1"
+      ],
+      [
+        "R34",
+        "1"
+      ],
+      [
+        "D6",
+        "5"
+      ],
+      [
+        "D7",
+        "5"
+      ],
+      [
+        "U11",
+        "2"
+      ],
+      [
+        "U11",
+        "8"
+      ],
+      [
+        "C46",
+        "1"
+      ],
+      [
+        "C47",
+        "1"
+      ],
+      [
+        "U12",
+        "2"
+      ],
+      [
+        "U12",
+        "8"
+      ],
+      [
+        "C50",
+        "1"
+      ],
+      [
+        "C51",
+        "1"
+      ],
+      [
+        "R55",
+        "1"
+      ]
+    ],
+    "N_01_9": [
+      [
+        "U3",
+        "5"
+      ],
+      [
+        "L2",
+        "2"
+      ]
+    ],
+    "VCC5V0_SYS": [
+      [
+        "U3",
+        "7"
+      ],
+      [
+        "R6",
+        "1"
+      ],
+      [
+        "C8",
+        "1"
+      ],
+      [
+        "U9",
+        "5"
+      ],
+      [
+        "C38",
+        "1"
+      ],
+      [
+        "L9",
+        "1"
+      ],
+      [
+        "U13",
+        "5"
+      ],
+      [
+        "C54",
+        "1"
+      ]
+    ],
+    "BST_5V": [
+      [
+        "U3",
+        "3"
+      ],
+      [
+        "U3",
+        "1"
+      ],
+      [
+        "R6",
+        "2"
+      ],
+      [
+        "R7",
+        "1"
+      ],
+      [
+        "C9",
+        "1"
+      ]
+    ],
+    "PMIC_EXT_EN": [
+      [
+        "U5",
+        "2"
+      ],
+      [
+        "U4",
+        "60"
+      ]
+    ],
+    "I2C0_SCL": [
+      [
+        "U5",
+        "3"
+      ],
+      [
+        "U4",
+        "1"
+      ],
+      [
+        "U6",
+        "AF24"
+      ],
+      [
+        "R8",
+        "2"
+      ]
+    ],
+    "I2C0_SDA": [
+      [
+        "U5",
+        "4"
+      ],
+      [
+        "U4",
+        "2"
+      ],
+      [
+        "U6",
+        "AB21"
+      ],
+      [
+        "R9",
+        "2"
+      ]
+    ],
+    "N_01_10": [
+      [
+        "U5",
+        "6"
+      ],
+      [
+        "L8",
+        "1"
+      ]
+    ],
+    "VDD_CPU": [
+      [
+        "U5",
+        "7"
+      ],
+      [
+        "L8",
+        "2"
+      ],
+      [
+        "C11",
+        "1"
+      ],
+      [
+        "U6",
+        "J15"
+      ],
+      [
+        "U6",
+        "K15"
+      ],
+      [
+        "U6",
+        "L15"
+      ],
+      [
+        "U6",
+        "M15"
+      ],
+      [
+        "C23",
+        "1"
+      ],
+      [
+        "C24",
+        "1"
+      ]
+    ],
+    "PMIC_INT": [
+      [
+        "U4",
+        "7"
+      ],
+      [
+        "U6",
+        "AA22"
+      ]
+    ],
+    "PMIC_SLEEP": [
+      [
+        "U4",
+        "49"
+      ],
+      [
+        "U6",
+        "AG28"
+      ],
+      [
+        "C22",
+        "2"
+      ]
+    ],
+    "NPOR": [
+      [
+        "U4",
+        "67"
+      ],
+      [
+        "U6",
+        "AF28"
+      ],
+      [
+        "U6",
+        "AH27"
+      ],
+      [
+        "Y2",
+        "3"
+      ],
+      [
+        "C22",
+        "1"
+      ],
+      [
+        "SW2",
+        "1"
+      ]
+    ],
+    "CLK32K_IN": [
+      [
+        "U4",
+        "68"
+      ],
+      [
+        "U6",
+        "AD23"
+      ]
+    ],
+    "N_01_11": [
+      [
+        "U4",
+        "50"
+      ],
+      [
+        "Y1",
+        "3"
+      ],
+      [
+        "C14",
+        "1"
+      ]
+    ],
+    "N_01_12": [
+      [
+        "U4",
+        "51"
+      ],
+      [
+        "Y1",
+        "1"
+      ],
+      [
+        "C13",
+        "1"
+      ]
+    ],
+    "N_01_13": [
+      [
+        "U4",
+        "45"
+      ],
+      [
+        "C15",
+        "1"
+      ]
+    ],
+    "N_01_14": [
+      [
+        "U4",
+        "12"
+      ],
+      [
+        "L3",
+        "1"
+      ]
+    ],
+    "VDD_LOGIC": [
+      [
+        "U4",
+        "13"
+      ],
+      [
+        "L3",
+        "2"
+      ],
+      [
+        "U6",
+        "L12"
+      ],
+      [
+        "U6",
+        "M12"
+      ],
+      [
+        "U6",
+        "N13"
+      ],
+      [
+        "U6",
+        "P13"
+      ],
+      [
+        "C25",
+        "1"
+      ],
+      [
+        "C26",
+        "1"
+      ]
+    ],
+    "N_01_15": [
+      [
+        "U4",
+        "9"
+      ],
+      [
+        "L4",
+        "1"
+      ]
+    ],
+    "VDD_GPU": [
+      [
+        "U4",
+        "8"
+      ],
+      [
+        "L4",
+        "2"
+      ],
+      [
+        "U6",
+        "R13"
+      ],
+      [
+        "U6",
+        "T13"
+      ],
+      [
+        "U6",
+        "U11"
+      ],
+      [
+        "C27",
+        "1"
+      ]
+    ],
+    "N_01_16": [
+      [
+        "U4",
+        "25"
+      ],
+      [
+        "L5",
+        "1"
+      ]
+    ],
+    "VCC_DDR": [
+      [
+        "U4",
+        "27"
+      ],
+      [
+        "L5",
+        "2"
+      ],
+      [
+        "U8",
+        "A4"
+      ],
+      [
+        "U8",
+        "B3"
+      ],
+      [
+        "R17",
+        "2"
+      ],
+      [
+        "C32",
+        "1"
+      ],
+      [
+        "C33",
+        "1"
+      ],
+      [
+        "C34",
+        "1"
+      ]
+    ],
+    "N_01_17": [
+      [
+        "U4",
+        "65"
+      ],
+      [
+        "L6",
+        "1"
+      ]
+    ],
+    "N_01_18": [
+      [
+        "U4",
+        "53"
+      ],
+      [
+        "L7",
+        "1"
+      ]
+    ],
+    "VCC_1V8": [
+      [
+        "U4",
+        "59"
+      ],
+      [
+        "U4",
+        "20"
+      ],
+      [
+        "U4",
+        "5"
+      ],
+      [
+        "L7",
+        "2"
+      ],
+      [
+        "U6",
+        "H17"
+      ],
+      [
+        "U6",
+        "H18"
+      ],
+      [
+        "U7",
+        "C6"
+      ],
+      [
+        "R14",
+        "1"
+      ],
+      [
+        "R15",
+        "1"
+      ],
+      [
+        "C31",
+        "1"
+      ],
+      [
+        "U8",
+        "F1"
+      ],
+      [
+        "C35",
+        "1"
+      ]
+    ],
+    "VCC_1V8_PMU": [
+      [
+        "U4",
+        "23"
+      ],
+      [
+        "U4",
+        "44"
+      ],
+      [
+        "U4",
+        "48"
+      ],
+      [
+        "R8",
+        "1"
+      ],
+      [
+        "R9",
+        "1"
+      ]
+    ],
+    "VCC_0V9_PMU": [
+      [
+        "U4",
+        "21"
+      ]
+    ],
+    "VCC3V3_SD": [
+      [
+        "U4",
+        "28"
+      ],
+      [
+        "J9",
+        "4"
+      ],
+      [
+        "R48",
+        "1"
+      ],
+      [
+        "R49",
+        "1"
+      ],
+      [
+        "R50",
+        "1"
+      ],
+      [
+        "R51",
+        "1"
+      ],
+      [
+        "R52",
+        "1"
+      ],
+      [
+        "C56",
+        "1"
+      ]
+    ],
+    "VCC1V8_MIPI": [
+      [
+        "U4",
+        "31"
+      ],
+      [
+        "U6",
+        "Y17"
+      ],
+      [
+        "J3",
+        "6"
+      ],
+      [
+        "C37",
+        "1"
+      ]
+    ],
+    "VCC0V9_MIPI": [
+      [
+        "U4",
+        "3"
+      ],
+      [
+        "U6",
+        "W16"
+      ]
+    ],
+    "VCC3V3_LCD": [
+      [
+        "U4",
+        "6"
+      ],
+      [
+        "J3",
+        "4"
+      ],
+      [
+        "C36",
+        "1"
+      ]
+    ],
+    "N_02_1": [
+      [
+        "U6",
+        "AF27"
+      ],
+      [
+        "Y2",
+        "1"
+      ],
+      [
+        "C21",
+        "1"
+      ]
+    ],
+    "RECOVERY_KEY": [
+      [
+        "U6",
+        "B27"
+      ],
+      [
+        "SW3",
+        "1"
+      ]
+    ],
+    "EMMC_D0": [
+      [
+        "U6",
+        "A24"
+      ],
+      [
+        "U7",
+        "H3"
+      ]
+    ],
+    "EMMC_D1": [
+      [
+        "U6",
+        "C21"
+      ],
+      [
+        "U7",
+        "H4"
+      ]
+    ],
+    "EMMC_D2": [
+      [
+        "U6",
+        "B24"
+      ],
+      [
+        "U7",
+        "H5"
+      ]
+    ],
+    "EMMC_D3": [
+      [
+        "U6",
+        "D21"
+      ],
+      [
+        "U7",
+        "J2"
+      ]
+    ],
+    "EMMC_D4": [
+      [
+        "U6",
+        "A25"
+      ],
+      [
+        "U7",
+        "J3"
+      ]
+    ],
+    "EMMC_D5": [
+      [
+        "U6",
+        "E21"
+      ],
+      [
+        "U7",
+        "J4"
+      ]
+    ],
+    "EMMC_D6": [
+      [
+        "U6",
+        "E22"
+      ],
+      [
+        "U7",
+        "J5"
+      ]
+    ],
+    "EMMC_D7": [
+      [
+        "U6",
+        "B25"
+      ],
+      [
+        "U7",
+        "J6"
+      ]
+    ],
+    "EMMC_CMD": [
+      [
+        "U6",
+        "B22"
+      ],
+      [
+        "U7",
+        "W5"
+      ],
+      [
+        "R14",
+        "2"
+      ]
+    ],
+    "N_02_2": [
+      [
+        "U6",
+        "A23"
+      ],
+      [
+        "R12",
+        "1"
+      ]
+    ],
+    "N_02_3": [
+      [
+        "U6",
+        "A26"
+      ],
+      [
+        "U7",
+        "R5"
+      ],
+      [
+        "R13",
+        "1"
+      ]
+    ],
+    "EMMC_RSTn": [
+      [
+        "U6",
+        "F20"
+      ],
+      [
+        "U7",
+        "K5"
+      ],
+      [
+        "R15",
+        "2"
+      ]
+    ],
+    "N_02_4": [
+      [
+        "U7",
+        "W6"
+      ],
+      [
+        "R12",
+        "2"
+      ]
+    ],
+    "N_02_5": [
+      [
+        "U7",
+        "K2"
+      ],
+      [
+        "C29",
+        "1"
+      ]
+    ],
+    "DDR_DQ_A[0:15]": [
+      [
+        "U6",
+        "F2"
+      ],
+      [
+        "U8",
+        "DQ_A"
+      ]
+    ],
+    "DDR_DQS_A": [
+      [
+        "U6",
+        "DQS_A"
+      ],
+      [
+        "U8",
+        "DQS_A"
+      ]
+    ],
+    "DDR_CA_A[0:5]": [
+      [
+        "U6",
+        "CA_A"
+      ],
+      [
+        "U8",
+        "CA_A"
+      ]
+    ],
+    "DDR_CK_A": [
+      [
+        "U6",
+        "CK_A"
+      ],
+      [
+        "U8",
+        "CK_A"
+      ]
+    ],
+    "DDR_CS_A": [
+      [
+        "U6",
+        "CS_A"
+      ],
+      [
+        "U8",
+        "CS_A"
+      ]
+    ],
+    "DDR_DQ_B[0:15]": [
+      [
+        "U6",
+        "DQ_B"
+      ],
+      [
+        "U8",
+        "DQ_B"
+      ]
+    ],
+    "DDR_DQS_B": [
+      [
+        "U6",
+        "DQS_B"
+      ],
+      [
+        "U8",
+        "DQS_B"
+      ]
+    ],
+    "DDR_CA_B[0:5]": [
+      [
+        "U6",
+        "CA_B"
+      ],
+      [
+        "U8",
+        "CA_B"
+      ]
+    ],
+    "DDR_CK_B": [
+      [
+        "U6",
+        "CK_B"
+      ],
+      [
+        "U8",
+        "CK_B"
+      ]
+    ],
+    "DDR_CS_B": [
+      [
+        "U6",
+        "CS_B"
+      ],
+      [
+        "U8",
+        "CS_B"
+      ]
+    ],
+    "LPDDR4_RESETn": [
+      [
+        "U6",
+        "F11"
+      ],
+      [
+        "U8",
+        "T11"
+      ]
+    ],
+    "N_02_6": [
+      [
+        "U6",
+        "ZQ"
+      ],
+      [
+        "R16",
+        "1"
+      ]
+    ],
+    "N_02_7": [
+      [
+        "U8",
+        "A5"
+      ],
+      [
+        "R17",
+        "1"
+      ]
+    ],
+    "LCD_BL_PWM": [
+      [
+        "U6",
+        "AE23"
+      ],
+      [
+        "U9",
+        "4"
+      ],
+      [
+        "R18",
+        "1"
+      ]
+    ],
+    "LCD_RST": [
+      [
+        "U6",
+        "AD22"
+      ],
+      [
+        "J3",
+        "8"
+      ]
+    ],
+    "LCD_BL_EN": [
+      [
+        "U6",
+        "AD21"
+      ]
+    ],
+    "TP_INT": [
+      [
+        "U6",
+        "AC22"
+      ],
+      [
+        "J4",
+        "5"
+      ],
+      [
+        "D5",
+        "6"
+      ]
+    ],
+    "TP_RST": [
+      [
+        "U6",
+        "AA20"
+      ],
+      [
+        "J4",
+        "6"
+      ],
+      [
+        "D5",
+        "4"
+      ]
+    ],
+    "MIPI_DSI_D0P": [
+      [
+        "U6",
+        "AH17"
+      ],
+      [
+        "J3",
+        "11"
+      ]
+    ],
+    "MIPI_DSI_D0N": [
+      [
+        "U6",
+        "AG17"
+      ],
+      [
+        "J3",
+        "12"
+      ]
+    ],
+    "MIPI_DSI_D1P": [
+      [
+        "U6",
+        "AH16"
+      ],
+      [
+        "J3",
+        "14"
+      ]
+    ],
+    "MIPI_DSI_D1N": [
+      [
+        "U6",
+        "AG16"
+      ],
+      [
+        "J3",
+        "15"
+      ]
+    ],
+    "MIPI_DSI_CLKP": [
+      [
+        "U6",
+        "AH15"
+      ],
+      [
+        "J3",
+        "17"
+      ]
+    ],
+    "MIPI_DSI_CLKN": [
+      [
+        "U6",
+        "AG15"
+      ],
+      [
+        "J3",
+        "18"
+      ]
+    ],
+    "MIPI_DSI_D2P": [
+      [
+        "U6",
+        "AH14"
+      ],
+      [
+        "J3",
+        "20"
+      ]
+    ],
+    "MIPI_DSI_D2N": [
+      [
+        "U6",
+        "AG14"
+      ],
+      [
+        "J3",
+        "21"
+      ]
+    ],
+    "MIPI_DSI_D3P": [
+      [
+        "U6",
+        "AH13"
+      ],
+      [
+        "J3",
+        "23"
+      ]
+    ],
+    "MIPI_DSI_D3N": [
+      [
+        "U6",
+        "AG13"
+      ],
+      [
+        "J3",
+        "24"
+      ]
+    ],
+    "LED_K": [
+      [
+        "J3",
+        "1"
+      ],
+      [
+        "U9",
+        "3"
+      ],
+      [
+        "R19",
+        "1"
+      ]
+    ],
+    "LED_A": [
+      [
+        "J3",
+        "2"
+      ],
+      [
+        "D4",
+        "2"
+      ],
+      [
+        "C39",
+        "1"
+      ]
+    ],
+    "N_03_1": [
+      [
+        "U9",
+        "1"
+      ],
+      [
+        "L9",
+        "2"
+      ],
+      [
+        "D4",
+        "1"
+      ]
+    ],
+    "N_04_1": [
+      [
+        "U6",
+        "F28"
+      ],
+      [
+        "R20",
+        "1"
+      ]
+    ],
+    "N_04_2": [
+      [
+        "U6",
+        "G27"
+      ],
+      [
+        "R21",
+        "1"
+      ]
+    ],
+    "N_04_3": [
+      [
+        "U6",
+        "C27"
+      ],
+      [
+        "R22",
+        "1"
+      ]
+    ],
+    "N_04_4": [
+      [
+        "U6",
+        "C28"
+      ],
+      [
+        "R23",
+        "1"
+      ]
+    ],
+    "N_04_5": [
+      [
+        "U6",
+        "D27"
+      ],
+      [
+        "R24",
+        "1"
+      ]
+    ],
+    "N_04_6": [
+      [
+        "U6",
+        "G28"
+      ],
+      [
+        "R25",
+        "1"
+      ]
+    ],
+    "RGMII_RXD0": [
+      [
+        "U6",
+        "F27"
+      ],
+      [
+        "U10",
+        "25"
+      ],
+      [
+        "R30",
+        "2"
+      ]
+    ],
+    "RGMII_RXD1": [
+      [
+        "U6",
+        "H25"
+      ],
+      [
+        "U10",
+        "24"
+      ],
+      [
+        "R31",
+        "2"
+      ]
+    ],
+    "RGMII_RXD2": [
+      [
+        "U6",
+        "E27"
+      ],
+      [
+        "U10",
+        "23"
+      ]
+    ],
+    "RGMII_RXD3": [
+      [
+        "U6",
+        "E28"
+      ],
+      [
+        "U10",
+        "22"
+      ]
+    ],
+    "RGMII_RXC": [
+      [
+        "U6",
+        "B28"
+      ],
+      [
+        "U10",
+        "27"
+      ]
+    ],
+    "RGMII_RXCTL": [
+      [
+        "U6",
+        "F24"
+      ],
+      [
+        "U10",
+        "26"
+      ]
+    ],
+    "GMAC0_MDC": [
+      [
+        "U6",
+        "H24"
+      ],
+      [
+        "U10",
+        "13"
+      ]
+    ],
+    "GMAC0_MDIO": [
+      [
+        "U6",
+        "H23"
+      ],
+      [
+        "U10",
+        "14"
+      ],
+      [
+        "R27",
+        "2"
+      ]
+    ],
+    "PHY_RSTn": [
+      [
+        "U6",
+        "AH26"
+      ],
+      [
+        "U10",
+        "12"
+      ],
+      [
+        "R28",
+        "2"
+      ]
+    ],
+    "PHY_INTn": [
+      [
+        "U6",
+        "AE24"
+      ],
+      [
+        "U10",
+        "31"
+      ],
+      [
+        "R29",
+        "2"
+      ]
+    ],
+    "RGMII_TXD0": [
+      [
+        "R20",
+        "2"
+      ],
+      [
+        "U10",
+        "18"
+      ]
+    ],
+    "RGMII_TXD1": [
+      [
+        "R21",
+        "2"
+      ],
+      [
+        "U10",
+        "17"
+      ]
+    ],
+    "RGMII_TXD2": [
+      [
+        "R22",
+        "2"
+      ],
+      [
+        "U10",
+        "16"
+      ]
+    ],
+    "RGMII_TXD3": [
+      [
+        "R23",
+        "2"
+      ],
+      [
+        "U10",
+        "15"
+      ]
+    ],
+    "RGMII_TXC": [
+      [
+        "R24",
+        "2"
+      ],
+      [
+        "U10",
+        "20"
+      ]
+    ],
+    "RGMII_TXCTL": [
+      [
+        "R25",
+        "2"
+      ],
+      [
+        "U10",
+        "19"
+      ]
+    ],
+    "N_04_7": [
+      [
+        "U10",
+        "36"
+      ],
+      [
+        "Y3",
+        "3"
+      ],
+      [
+        "C42",
+        "1"
+      ]
+    ],
+    "N_04_8": [
+      [
+        "U10",
+        "37"
+      ],
+      [
+        "Y3",
+        "1"
+      ],
+      [
+        "C41",
+        "1"
+      ]
+    ],
+    "MDI0_P": [
+      [
+        "U10",
+        "1"
+      ],
+      [
+        "J5",
+        "1"
+      ],
+      [
+        "D6",
+        "1"
+      ]
+    ],
+    "MDI0_N": [
+      [
+        "U10",
+        "2"
+      ],
+      [
+        "J5",
+        "2"
+      ],
+      [
+        "D6",
+        "3"
+      ]
+    ],
+    "MDI1_P": [
+      [
+        "U10",
+        "4"
+      ],
+      [
+        "J5",
+        "3"
+      ],
+      [
+        "D6",
+        "6"
+      ]
+    ],
+    "MDI1_N": [
+      [
+        "U10",
+        "5"
+      ],
+      [
+        "J5",
+        "4"
+      ],
+      [
+        "D6",
+        "4"
+      ]
+    ],
+    "MDI2_P": [
+      [
+        "U10",
+        "6"
+      ],
+      [
+        "J5",
+        "5"
+      ],
+      [
+        "D7",
+        "1"
+      ]
+    ],
+    "MDI2_N": [
+      [
+        "U10",
+        "7"
+      ],
+      [
+        "J5",
+        "6"
+      ],
+      [
+        "D7",
+        "3"
+      ]
+    ],
+    "MDI3_P": [
+      [
+        "U10",
+        "9"
+      ],
+      [
+        "J5",
+        "7"
+      ],
+      [
+        "D7",
+        "6"
+      ]
+    ],
+    "MDI3_N": [
+      [
+        "U10",
+        "10"
+      ],
+      [
+        "J5",
+        "8"
+      ],
+      [
+        "D7",
+        "4"
+      ]
+    ],
+    "PHY_LED0": [
+      [
+        "U10",
+        "32"
+      ],
+      [
+        "R32",
+        "2"
+      ]
+    ],
+    "PHY_LED1": [
+      [
+        "U10",
+        "33"
+      ],
+      [
+        "J5",
+        "12"
+      ]
+    ],
+    "PHY_LED2": [
+      [
+        "U10",
+        "34"
+      ],
+      [
+        "J5",
+        "14"
+      ]
+    ],
+    "N_04_9": [
+      [
+        "U10",
+        "35"
+      ]
+    ],
+    "N_04_10": [
+      [
+        "U10",
+        "30"
+      ],
+      [
+        "L10",
+        "1"
+      ]
+    ],
+    "PHY_1V0": [
+      [
+        "U10",
+        "21"
+      ],
+      [
+        "U10",
+        "3"
+      ],
+      [
+        "U10",
+        "8"
+      ],
+      [
+        "U10",
+        "38"
+      ],
+      [
+        "L10",
+        "2"
+      ],
+      [
+        "C43",
+        "1"
+      ]
+    ],
+    "N_04_11": [
+      [
+        "J5",
+        "9"
+      ],
+      [
+        "C44",
+        "1"
+      ]
+    ],
+    "N_04_12": [
+      [
+        "J5",
+        "13"
+      ],
+      [
+        "R34",
+        "2"
+      ]
+    ],
+    "N_04_13": [
+      [
+        "J5",
+        "S1"
+      ],
+      [
+        "C45",
+        "1"
+      ]
+    ],
+    "UART3_TX": [
+      [
+        "U6",
+        "E18"
+      ],
+      [
+        "U11",
+        "7"
+      ]
+    ],
+    "UART3_RX": [
+      [
+        "U6",
+        "D18"
+      ],
+      [
+        "U11",
+        "4"
+      ]
+    ],
+    "RS485_1_DE": [
+      [
+        "U6",
+        "A19"
+      ],
+      [
+        "U11",
+        "5"
+      ],
+      [
+        "U11",
+        "6"
+      ],
+      [
+        "R35",
+        "1"
+      ]
+    ],
+    "UART4_TX": [
+      [
+        "U6",
+        "C20"
+      ],
+      [
+        "U12",
+        "7"
+      ]
+    ],
+    "UART4_RX": [
+      [
+        "U6",
+        "F18"
+      ],
+      [
+        "U12",
+        "4"
+      ]
+    ],
+    "RS485_2_DE": [
+      [
+        "U6",
+        "AD4"
+      ],
+      [
+        "U12",
+        "5"
+      ],
+      [
+        "U12",
+        "6"
+      ],
+      [
+        "R40",
+        "1"
+      ]
+    ],
+    "VISO_485_1": [
+      [
+        "U11",
+        "12"
+      ],
+      [
+        "U11",
+        "19"
+      ],
+      [
+        "C48",
+        "1"
+      ],
+      [
+        "C49",
+        "1"
+      ],
+      [
+        "R36",
+        "1"
+      ]
+    ],
+    "N_05_1": [
+      [
+        "U11",
+        "18"
+      ],
+      [
+        "U11",
+        "13"
+      ],
+      [
+        "R36",
+        "2"
+      ],
+      [
+        "R38",
+        "1"
+      ],
+      [
+        "F1",
+        "1"
+      ]
+    ],
+    "N_05_2": [
+      [
+        "U11",
+        "17"
+      ],
+      [
+        "U11",
+        "15"
+      ],
+      [
+        "R37",
+        "1"
+      ],
+      [
+        "JP1",
+        "2"
+      ],
+      [
+        "F2",
+        "1"
+      ]
+    ],
+    "GND_ISO1": [
+      [
+        "U11",
+        "11"
+      ],
+      [
+        "U11",
+        "14"
+      ],
+      [
+        "U11",
+        "16"
+      ],
+      [
+        "U11",
+        "20"
+      ],
+      [
+        "C48",
+        "2"
+      ],
+      [
+        "C49",
+        "2"
+      ],
+      [
+        "R37",
+        "2"
+      ],
+      [
+        "F2",
+        "2"
+      ],
+      [
+        "D8",
+        "2"
+      ],
+      [
+        "D8",
+        "3"
+      ],
+      [
+        "J6",
+        "2"
+      ],
+      [
+        "J6",
+        "3"
+      ]
+    ],
+    "N_05_3": [
+      [
+        "R38",
+        "2"
+      ],
+      [
+        "JP1",
+        "1"
+      ]
+    ],
+    "RS485_1_A": [
+      [
+        "F1",
+        "2"
+      ],
+      [
+        "D8",
+        "1"
+      ],
+      [
+        "J6",
+        "1"
+      ]
+    ],
+    "VISO_485_2": [
+      [
+        "U12",
+        "12"
+      ],
+      [
+        "U12",
+        "19"
+      ],
+      [
+        "C52",
+        "1"
+      ],
+      [
+        "C53",
+        "1"
+      ],
+      [
+        "R41",
+        "1"
+      ]
+    ],
+    "N_05_4": [
+      [
+        "U12",
+        "18"
+      ],
+      [
+        "U12",
+        "13"
+      ],
+      [
+        "R41",
+        "2"
+      ],
+      [
+        "R43",
+        "1"
+      ],
+      [
+        "F3",
+        "1"
+      ]
+    ],
+    "N_05_5": [
+      [
+        "U12",
+        "17"
+      ],
+      [
+        "U12",
+        "15"
+      ],
+      [
+        "R42",
+        "1"
+      ],
+      [
+        "JP2",
+        "2"
+      ],
+      [
+        "F4",
+        "1"
+      ]
+    ],
+    "GND_ISO2": [
+      [
+        "U12",
+        "11"
+      ],
+      [
+        "U12",
+        "14"
+      ],
+      [
+        "U12",
+        "16"
+      ],
+      [
+        "U12",
+        "20"
+      ],
+      [
+        "C52",
+        "2"
+      ],
+      [
+        "C53",
+        "2"
+      ],
+      [
+        "R42",
+        "2"
+      ],
+      [
+        "F4",
+        "2"
+      ],
+      [
+        "D9",
+        "2"
+      ],
+      [
+        "D9",
+        "3"
+      ],
+      [
+        "J7",
+        "2"
+      ],
+      [
+        "J7",
+        "3"
+      ]
+    ],
+    "N_05_6": [
+      [
+        "R43",
+        "2"
+      ],
+      [
+        "JP2",
+        "1"
+      ]
+    ],
+    "RS485_2_A": [
+      [
+        "F3",
+        "2"
+      ],
+      [
+        "D9",
+        "1"
+      ],
+      [
+        "J7",
+        "1"
+      ]
+    ],
+    "USB_HOST_DP": [
+      [
+        "U6",
+        "P24"
+      ],
+      [
+        "D10",
+        "1"
+      ],
+      [
+        "D10",
+        "6"
+      ],
+      [
+        "J8",
+        "3"
+      ]
+    ],
+    "USB_HOST_DM": [
+      [
+        "U6",
+        "P25"
+      ],
+      [
+        "D10",
+        "3"
+      ],
+      [
+        "D10",
+        "4"
+      ],
+      [
+        "J8",
+        "2"
+      ]
+    ],
+    "USB_HOST_EN": [
+      [
+        "U6",
+        "AF25"
+      ],
+      [
+        "U13",
+        "4"
+      ],
+      [
+        "R45",
+        "1"
+      ]
+    ],
+    "UART2_TX_DBG": [
+      [
+        "U6",
+        "AH24"
+      ],
+      [
+        "R53",
+        "1"
+      ]
+    ],
+    "UART2_RX_DBG": [
+      [
+        "U6",
+        "AC20"
+      ],
+      [
+        "R54",
+        "1"
+      ]
+    ],
+    "SD0_D0": [
+      [
+        "U6",
+        "J25"
+      ],
+      [
+        "J9",
+        "7"
+      ],
+      [
+        "R49",
+        "2"
+      ]
+    ],
+    "SD0_D1": [
+      [
+        "U6",
+        "J24"
+      ],
+      [
+        "J9",
+        "8"
+      ],
+      [
+        "R50",
+        "2"
+      ]
+    ],
+    "SD0_D2": [
+      [
+        "U6",
+        "H26"
+      ],
+      [
+        "J9",
+        "1"
+      ],
+      [
+        "R51",
+        "2"
+      ]
+    ],
+    "SD0_D3": [
+      [
+        "U6",
+        "J23"
+      ],
+      [
+        "J9",
+        "2"
+      ],
+      [
+        "R52",
+        "2"
+      ]
+    ],
+    "SD0_CLK": [
+      [
+        "U6",
+        "H28"
+      ],
+      [
+        "R47",
+        "1"
+      ]
+    ],
+    "SD0_CMD": [
+      [
+        "U6",
+        "H27"
+      ],
+      [
+        "J9",
+        "3"
+      ],
+      [
+        "R48",
+        "2"
+      ]
+    ],
+    "SD0_DET": [
+      [
+        "U6",
+        "Y22"
+      ],
+      [
+        "J9",
+        "9"
+      ]
+    ],
+    "LED_SYS_EN": [
+      [
+        "U6",
+        "AG27"
+      ],
+      [
+        "R56",
+        "1"
+      ]
+    ],
+    "VBUS_USB_HOST": [
+      [
+        "U13",
+        "1"
+      ],
+      [
+        "C55",
+        "1"
+      ],
+      [
+        "D10",
+        "5"
+      ],
+      [
+        "J8",
+        "1"
+      ]
+    ],
+    "N_06_1": [
+      [
+        "U13",
+        "3"
+      ],
+      [
+        "R46",
+        "1"
+      ]
+    ],
+    "N_06_2": [
+      [
+        "J9",
+        "5"
+      ],
+      [
+        "R47",
+        "2"
+      ]
+    ],
+    "N_06_3": [
+      [
+        "J10",
+        "1"
+      ],
+      [
+        "R53",
+        "2"
+      ]
+    ],
+    "N_06_4": [
+      [
+        "J10",
+        "2"
+      ],
+      [
+        "R54",
+        "2"
+      ]
+    ],
+    "N_06_5": [
+      [
+        "R55",
+        "2"
+      ],
+      [
+        "D11",
+        "1"
+      ]
+    ],
+    "N_06_6": [
+      [
+        "R56",
+        "2"
+      ],
+      [
+        "D12",
+        "1"
+      ]
+    ]
+  }
+}
