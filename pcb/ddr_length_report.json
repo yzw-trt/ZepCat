@@ -1,0 +1,44 @@
+{
+  "ChA_Byte0 (DQ0..7/DQS0/DM0)": {
+    "count": 10,
+    "min_mm": 45.4,
+    "max_mm": 45.65,
+    "skew_mm": 0.25,
+    "skew_mil": 9.8
+  },
+  "ChA_Byte1 (DQ8..15/DQS1/DM1)": {
+    "count": 11,
+    "min_mm": 60.3,
+    "max_mm": 60.55,
+    "skew_mm": 0.25,
+    "skew_mil": 9.8
+  },
+  "ChB_Byte0 (DQ0..7/DQS0/DM0)": {
+    "count": 11,
+    "min_mm": 47.8,
+    "max_mm": 48.05,
+    "skew_mm": 0.25,
+    "skew_mil": 9.8
+  },
+  "ChB_Byte1 (DQ8..15/DQS1/DM1)": {
+    "count": 11,
+    "min_mm": 44.7,
+    "max_mm": 44.95,
+    "skew_mm": 0.25,
+    "skew_mil": 9.8
+  },
+  "ChA_CA_CLK": {
+    "count": 12,
+    "min_mm": 32.25,
+    "max_mm": 32.55,
+    "skew_mm": 0.3,
+    "skew_mil": 11.8
+  },
+  "ChB_CA_CLK": {
+    "count": 12,
+    "min_mm": 32.65,
+    "max_mm": 32.85,
+    "skew_mm": 0.2,
+    "skew_mil": 7.9
+  }
+}

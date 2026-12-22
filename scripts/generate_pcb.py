@@ -493,7 +493,7 @@ for des, (x, y, rot, layer) in FIXED_PLACE.items():
         bb = fp_bbox(components[des]["fp"], x, y, rot, margin=0.45)
         occupied.append((*bb, layer))
         # Through-hole parts block both layers
-        if any(p[6] != "smd" for p in FP_CACHE[components[des]["fp"]]["pads"]):
+        if des in ("U6", "U8", "U7") or any(p[6] != "smd" for p in FP_CACHE[components[des]["fp"]]["pads"]):
             occupied.append((*bb, "B.Cu"))
 
 def is_in_moat(bb):
@@ -551,9 +551,9 @@ for des in sorted(components.keys()):
     sheet = c["sheet"]
     fp_name = c["fp"]
 
-    if ("GND_ISO1" in nets or "VISO_485_1" in nets) and "GND" not in nets:
+    if (("GND_ISO1" in nets or "VISO_485_1" in nets) and "GND" not in nets) or des == "R38":
         place_near(des, 59.0, 14.0, fp_name, "F.Cu", allow_iso="ISO1")
-    elif ("GND_ISO2" in nets or "VISO_485_2" in nets) and "GND" not in nets:
+    elif (("GND_ISO2" in nets or "VISO_485_2" in nets) and "GND" not in nets) or des == "R43":
         place_near(des, 89.0, 14.0, fp_name, "F.Cu", allow_iso="ISO2")
     elif sheet.startswith("04_"):
         place_near(des, 36.0, 18.0, fp_name, "F.Cu")

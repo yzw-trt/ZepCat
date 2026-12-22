@@ -1,7 +1,12 @@
 (version 1)
 
-(rule "FinePitch_8Layer_MinClearance"
-  (constraint clearance (min 0.10mm))
+(rule "FinePitch_8Layer_HDI_Rules"
+  (constraint clearance (min 0.09mm))
+  (constraint track_width (min 0.09mm))
+  (constraint via_diameter (min 0.22mm))
+  (constraint annular_width (min 0.05mm))
+  (constraint hole_clearance (min 0.09mm))
+  (constraint hole_size (min 0.12mm))
 )
 
 (rule "RS485_ISO1_4mm_Creepage"
