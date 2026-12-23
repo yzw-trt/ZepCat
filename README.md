@@ -124,3 +124,16 @@
 3. 在左侧 Projects 面板中依次双击 `schematics\00_Top_Level.SchDoc` 及各子页即可浏览。
 4. 如需保存为 AD15 默认二进制格式：打开各 `.SchDoc` 后点击 **File → Save As...**，保存类型选择 **Binary Schematic Document (*.SchDoc)** 覆盖保存即可。
 5. 如打开时提示图纸边界或字体告警，在 **Design → Document Options** 中确认纸张为 `A3 Landscape` 即可正常显示。
+
+---
+
+## 外壳
+
+外壳模型位于 `enclosure/`，详见 [enclosure/README.md](enclosure/README.md)。
+
+- Blender 文件：`enclosure/ZepCat_Enclosure.blend`
+- STL 文件：
+  - `enclosure/stl/ZepCat_Front_Frame.stl`
+  - `enclosure/stl/ZepCat_Back_Cover.stl`
+  - `enclosure/stl/ZepCat_Button_Caps_x3.stl`
+- 渲染图：`enclosure/renders/`
